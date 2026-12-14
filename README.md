@@ -8,7 +8,11 @@ Simulador em Java (Swing) com votação sequencial para dois cargos (**Vereador*
 
 Veja a urna funcionando com gravação dos votos no Firebase
 
-https://github.com/user-attachments/assets/b8cf4fb7-7d0a-44f1-ad7b-f5d15ddd1483
+
+
+https://github.com/user-attachments/assets/768b942e-53cf-4f67-8bfc-e271b15ea9cf
+
+
 
 
 
